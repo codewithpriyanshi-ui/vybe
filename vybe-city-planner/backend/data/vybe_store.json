@@ -1,0 +1,2076 @@
+{
+  "places": [
+    {
+      "id": "seed-gateway-of-india",
+      "name": "Gateway of India",
+      "slug": "gateway-of-india",
+      "description": "Monumental basalt arch overlooking the Arabian Sea at Apollo Bunder, ideal for harbour walks and heritage photography.",
+      "area": "South Mumbai",
+      "locality": "Colaba",
+      "category": "Places and tourist attractions",
+      "address": "Apollo Bandar, Colaba, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8347,
+          18.922
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Family fun",
+        "Romantic",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Waterfront promenade",
+        "Heritage landmark",
+        "Photography spot"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-marine-drive",
+      "name": "Marine Drive Promenade",
+      "slug": "marine-drive-promenade",
+      "description": "Sweeping 3.6-kilometre curved sea-facing boulevard lined with Art Deco buildings, sunset views, and open sea breeze.",
+      "area": "South Mumbai",
+      "locality": "Nariman Point – Chowpatty",
+      "category": "Places and tourist attractions",
+      "address": "Netaji Subhash Chandra Bose Road, South Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8231,
+          18.9432
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Romantic",
+        "Spontaneous",
+        "Exploration"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Seafront walkway",
+        "Sunset views",
+        "Art Deco architecture"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-csmvs-museum",
+      "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "slug": "csmvs-museum",
+      "description": "Indo-Saracenic heritage museum housing art, archaeology, sculpture, and natural history galleries in lush grounds.",
+      "area": "South Mumbai",
+      "locality": "Kala Ghoda, Fort",
+      "category": "Places and tourist attractions",
+      "address": "159-161 Mahatma Gandhi Road, Fort, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8325,
+          18.9269
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?w=900"
+      ],
+      "supported_moods": [
+        "Creative",
+        "Exploration",
+        "Family fun",
+        "Relaxation"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo"
+      ],
+      "amenities": [
+        "Museum galleries",
+        "Heritage gardens",
+        "Indoor cultural space"
+      ],
+      "indoor_outdoor": "Indoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-kala-ghoda-precinct",
+      "name": "Kala Ghoda Art & Heritage Precinct",
+      "slug": "kala-ghoda-precinct",
+      "description": "Walkable cultural crescent known for independent galleries, bookshops, heritage architecture, and street-side cafés.",
+      "area": "South Mumbai",
+      "locality": "Fort",
+      "category": "Cafes and restaurants",
+      "address": "Kala Ghoda, Fort, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8321,
+          18.9281
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900"
+      ],
+      "supported_moods": [
+        "Creative",
+        "Exploration",
+        "Food lover",
+        "Shopping"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Art galleries",
+        "Walkable precinct",
+        "Independent cafés"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-horniman-circle",
+      "name": "Horniman Circle Gardens",
+      "slug": "horniman-circle-gardens",
+      "description": "Circular Victorian-era park framed by neoclassical colonnades — a calm pocket of greenery amid historic Fort.",
+      "area": "South Mumbai",
+      "locality": "Fort",
+      "category": "Places and tourist attractions",
+      "address": "Horniman Circle, Fort, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8342,
+          18.9318
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Creative",
+        "Exploration"
+      ],
+      "supported_companions": [
+        "Solo",
+        "Partner",
+        "Friends",
+        "Family"
+      ],
+      "amenities": [
+        "Shaded garden",
+        "Heritage architecture",
+        "Quiet seating"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-girgaon-chowpatty",
+      "name": "Girgaon Chowpatty",
+      "slug": "girgaon-chowpatty",
+      "description": "Classic city beach at the northern end of Marine Drive, popular for evening strolls and traditional Mumbai street snacks.",
+      "area": "South Mumbai",
+      "locality": "Girgaon",
+      "category": "Famous food places",
+      "address": "Girgaon Chowpatty, South Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.813,
+          18.9543
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Family fun",
+        "Spontaneous",
+        "Relaxation"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo"
+      ],
+      "amenities": [
+        "Beachfront",
+        "Street food stalls",
+        "Evening atmosphere"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-bandstand",
+      "name": "Bandstand Promenade",
+      "slug": "bandstand-promenade",
+      "description": "Breezy 1.2-kilometre seaside walkway in Bandra West connecting leafy residential lanes with Arabian Sea sunsets.",
+      "area": "Bandra",
+      "locality": "Bandra West",
+      "category": "Places and tourist attractions",
+      "address": "Byramji Jeejeebhoy Road, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8195,
+          19.0468
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Romantic",
+        "Spontaneous",
+        "Nature lover"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Family"
+      ],
+      "amenities": [
+        "Seafront walkway",
+        "Sunset views",
+        "Jogging track"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-carter-road",
+      "name": "Carter Road Promenade",
+      "slug": "carter-road-promenade",
+      "description": "Lively seafront promenade lined with casual eateries, mangrove views, and open amphitheatre seating.",
+      "area": "Bandra",
+      "locality": "Bandra West",
+      "category": "Famous food places",
+      "address": "Sangeet Samrat Naushad Ali Marg, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8224,
+          19.0672
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Party",
+        "Spontaneous",
+        "Friends"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Waterfront promenade",
+        "Food strip",
+        "Evening seating"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-bandra-fort",
+      "name": "Castella de Aguada (Bandra Fort)",
+      "slug": "bandra-fort",
+      "description": "17th-century Portuguese coastal watchtower ruins at Land's End offering panoramic views of Mahim Bay and the Bandra–Worli Sea Link.",
+      "area": "Bandra",
+      "locality": "Land's End, Bandra West",
+      "category": "Places and tourist attractions",
+      "address": "Land's End, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8184,
+          19.0422
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Romantic",
+        "Adventure",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Family"
+      ],
+      "amenities": [
+        "Historic ruins",
+        "Sea Link viewpoint",
+        "Amphitheatre park"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-chapel-road",
+      "name": "Chapel Road & Ranwar Village Art Lanes",
+      "slug": "chapel-road-ranwar-village",
+      "description": "Quiet heritage East Indian village lanes dotted with murals, colourful cottages, and cosy independent cafés.",
+      "area": "Bandra",
+      "locality": "Ranwar, Bandra West",
+      "category": "Cafes and restaurants",
+      "address": "Chapel Road, Ranwar Village, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8286,
+          19.0556
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900"
+      ],
+      "supported_moods": [
+        "Creative",
+        "Exploration",
+        "Food lover",
+        "Relaxation"
+      ],
+      "supported_companions": [
+        "Solo",
+        "Partner",
+        "Friends"
+      ],
+      "amenities": [
+        "Street murals",
+        "Walkable heritage lanes",
+        "Independent cafés"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-pali-hill-bandra",
+      "name": "Pali Hill & Hill Road Social Quarter",
+      "slug": "pali-hill-quarter",
+      "description": "Tree-lined neighbourhood avenues blending boutique shopping, artisanal bakeries, and lively evening social spots.",
+      "area": "Bandra",
+      "locality": "Pali Hill, Bandra West",
+      "category": "Nightlife",
+      "address": "Pali Hill & Hill Road, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8266,
+          19.0609
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+      ],
+      "supported_moods": [
+        "Party",
+        "Food lover",
+        "Luxury",
+        "Shopping"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Dining & nightlife hub",
+        "Tree-lined streets",
+        "Boutiques"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": false,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-vasai-fort",
+      "name": "Vasai Fort (Bassein Fort)",
+      "slug": "vasai-fort",
+      "description": "Expansive 16th-century coastal fort complex with stone arches, chapel ruins, banyan groves, and Arabian Sea views.",
+      "area": "Vasai–Virar",
+      "locality": "Vasai West",
+      "category": "Places and tourist attractions",
+      "address": "Killa Road, Vasai West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8152,
+          19.3304
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Adventure",
+        "Creative",
+        "Nature lover"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo"
+      ],
+      "amenities": [
+        "Historic fort ruins",
+        "Shaded pathways",
+        "Photography"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-arnala-beach",
+      "name": "Arnala Beach & Island Fort Coast",
+      "slug": "arnala-beach",
+      "description": "Wide sandy shoreline near Virar with views toward the historic sea-girt Arnala Fort and coastal fishing boats.",
+      "area": "Vasai–Virar",
+      "locality": "Arnala, Virar West",
+      "category": "Places and tourist attractions",
+      "address": "Arnala Beach Road, Virar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7393,
+          19.4619
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Family fun",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Partner",
+        "Solo"
+      ],
+      "amenities": [
+        "Sandy beach",
+        "Sea breeze",
+        "Coastal views"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-rajodi-beach",
+      "name": "Rajodi Beach",
+      "slug": "rajodi-beach",
+      "description": "Quiet black-sand shoreline tucked between casuarina groves — calmer and less crowded than main city beaches.",
+      "area": "Vasai–Virar",
+      "locality": "Rajodi, Virar West",
+      "category": "Resorts and staycations",
+      "address": "Rajodi Beach, Nalasopara–Virar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7556,
+          19.4293
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Romantic",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Friends",
+        "Family",
+        "Solo"
+      ],
+      "amenities": [
+        "Quiet coastline",
+        "Casuarina trees",
+        "Sunset horizon"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-kelva-beach",
+      "name": "Kelva Beach & Kelva Fort",
+      "slug": "kelva-beach-and-fort",
+      "description": "Long tranquil beach bordered by suru (casuarina) plantations with a historic stone fort resting at its southern edge.",
+      "area": "Palghar",
+      "locality": "Kelva, Palghar",
+      "category": "Resorts and staycations",
+      "address": "Kelva Beach Road, Palghar",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7327,
+          19.6126
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Family fun",
+        "Romantic"
+      ],
+      "supported_companions": [
+        "Family",
+        "Partner",
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Long sandy shore",
+        "Casuarina grove",
+        "Coastal fort"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-shirgaon-fort",
+      "name": "Shirgaon Fort & Beach",
+      "slug": "shirgaon-fort-and-beach",
+      "description": "Peaceful coastal village fort overlooking palm-fringed sands, offering an unhurried glimpse into Konkan coastal history.",
+      "area": "Palghar",
+      "locality": "Shirgaon, Palghar",
+      "category": "Places and tourist attractions",
+      "address": "Shirgaon, Palghar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7239,
+          19.6968
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Relaxation",
+        "Nature lover",
+        "Adventure"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo",
+        "Partner",
+        "Family"
+      ],
+      "amenities": [
+        "Heritage fort",
+        "Quiet beach",
+        "Scenic ramparts"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-kaldurg-fort",
+      "name": "Kaldurg Fort Hill Trail",
+      "slug": "kaldurg-fort",
+      "description": "Scenic hillside fort trail above Palghar known for misty green ridges, crisp morning air, and panoramic valley vistas.",
+      "area": "Palghar",
+      "locality": "Vaghoba Khind, Palghar",
+      "category": "Play zones and entertainment",
+      "address": "Kaldurg Trailhead, Palghar East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8105,
+          19.7131
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
+      ],
+      "supported_moods": [
+        "Adventure",
+        "Nature lover",
+        "Exploration",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Hill trail",
+        "Panoramic ridge",
+        "Open sky views"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": false,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-uttan-beach",
+      "name": "Uttan Beach & Coastal Drive",
+      "slug": "uttan-beach",
+      "description": "Breezy coastal stretch in Bhayandar West framed by rocky headlands, fishing hamlets, and quiet sunset points.",
+      "area": "Mira–Bhayandar",
+      "locality": "Uttan, Bhayandar West",
+      "category": "Places and tourist attractions",
+      "address": "Uttan Coastal Road, Bhayandar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7897,
+          19.2797
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Spontaneous",
+        "Romantic"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Family",
+        "Solo"
+      ],
+      "amenities": [
+        "Rocky coastline",
+        "Sunset viewpoint",
+        "Scenic drive"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-ghodbunder-fort",
+      "name": "Ghodbunder Fort & Creek Viewpoint",
+      "slug": "ghodbunder-fort",
+      "description": "Hilltop 18th-century stone bastion overlooking the Ulhas River and Vasai Creek — a breezy local heritage escape.",
+      "area": "Mira–Bhayandar",
+      "locality": "Ghodbunder Village, Mira Road",
+      "category": "Places and tourist attractions",
+      "address": "Ghodbunder Fort Road, Mira–Bhayandar",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8935,
+          19.2869
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Relaxation",
+        "Nature lover",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo",
+        "Partner",
+        "Family"
+      ],
+      "amenities": [
+        "Creek panorama",
+        "Historic walls",
+        "Quiet hilltop"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-uttan-lighthouse-point",
+      "name": "Uttan Lighthouse Headland",
+      "slug": "uttan-lighthouse-headland",
+      "description": "Elevated coastal promontory above Uttan offering uninterrupted Arabian Sea horizons and cool evening winds.",
+      "area": "Mira–Bhayandar",
+      "locality": "Pali–Uttan, Bhayandar West",
+      "category": "Resorts and staycations",
+      "address": "Uttan Lighthouse Road, Bhayandar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7852,
+          19.2704
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900"
+      ],
+      "supported_moods": [
+        "Romantic",
+        "Relaxation",
+        "Nature lover"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Sea horizon view",
+        "Coastal breeze",
+        "Quiet viewpoint"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T06:44:51.099275+00:00",
+      "updated_at": "2026-12-09T06:44:51.099275+00:00"
+    },
+    {
+      "id": "seed-colaba-causeway",
+      "name": "Colaba Causeway Dining & Arcade Strip",
+      "slug": "colaba-causeway-strip",
+      "description": "Historic commercial boulevard known for colonial facades, street-market stalls, Irani cafés, and lively all-day eateries.",
+      "area": "South Mumbai",
+      "locality": "Colaba",
+      "category": "Cafes and restaurants",
+      "address": "Shahid Bhagat Singh Road, Colaba, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8312,
+          18.9182
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Shopping",
+        "Exploration",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Street shopping",
+        "Cafés & eateries",
+        "Heritage colonnades"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-crawford-market",
+      "name": "Crawford Market (M.J. Phule Mandai) Quarter",
+      "slug": "crawford-market-quarter",
+      "description": "19th-century Victorian gothic market hall surrounded by bustling spice, produce, and traditional snack lanes.",
+      "area": "South Mumbai",
+      "locality": "Dhobi Talao, Fort",
+      "category": "Famous food places",
+      "address": "Lokmanya Tilak Marg, Fort, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8343,
+          18.9472
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Exploration",
+        "Shopping",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo",
+        "Family"
+      ],
+      "amenities": [
+        "Historic market hall",
+        "Fresh produce & spices",
+        "Local food lanes"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-ballard-estate",
+      "name": "Ballard Estate Heritage Quarter",
+      "slug": "ballard-estate-quarter",
+      "description": "Broad tree-lined Edwardian business avenues that transform into quiet architectural walks and evening social hangouts.",
+      "area": "South Mumbai",
+      "locality": "Ballard Estate, Fort",
+      "category": "Nightlife",
+      "address": "Ballard Estate, Fort, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8404,
+          18.9355
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900"
+      ],
+      "supported_moods": [
+        "Luxury",
+        "Creative",
+        "Party",
+        "Exploration"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Colleagues",
+        "Partner"
+      ],
+      "amenities": [
+        "Heritage avenues",
+        "Evening dining & lounges",
+        "Walkable blocks"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": false,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-ncpa-nariman-point",
+      "name": "NCPA & Nariman Point Cultural Waterfront",
+      "slug": "ncpa-nariman-point",
+      "description": "Sea-facing performing arts centre and promenade hosting theatre, live music, and cultural gatherings by the bay.",
+      "area": "South Mumbai",
+      "locality": "Nariman Point",
+      "category": "Play zones and entertainment",
+      "address": "NCPA Marg, Nariman Point, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8214,
+          18.9255
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=900"
+      ],
+      "supported_moods": [
+        "Creative",
+        "Luxury",
+        "Romantic",
+        "Relaxation"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Friends",
+        "Family",
+        "Solo"
+      ],
+      "amenities": [
+        "Performing arts venue",
+        "Seafront plaza",
+        "Indoor auditoriums"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-hanging-gardens",
+      "name": "Hanging Gardens & Kamala Nehru Park",
+      "slug": "hanging-gardens-malabar-hill",
+      "description": "Terraced hilltop gardens on Malabar Hill offering manicured hedges and sweeping views over Marine Drive and Back Bay.",
+      "area": "South Mumbai",
+      "locality": "Malabar Hill",
+      "category": "Places and tourist attractions",
+      "address": "Ridge Road, Malabar Hill, Mumbai",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8051,
+          18.9571
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=900"
+      ],
+      "supported_moods": [
+        "Nature lover",
+        "Family fun",
+        "Relaxation",
+        "Romantic"
+      ],
+      "supported_companions": [
+        "Family",
+        "Partner",
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Hilltop park",
+        "Bay overlook",
+        "Walking paths"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-mount-mary",
+      "name": "Mount Mary Basilica & Hilltop Steps",
+      "slug": "mount-mary-basilica",
+      "description": "Century-old hilltop basilica perched above Bandstand with serene stone architecture and sea breezes.",
+      "area": "Bandra",
+      "locality": "Mount Mary, Bandra West",
+      "category": "Places and tourist attractions",
+      "address": "Mount Mary Road, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8222,
+          19.0466
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1548013146-72479768bada?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Exploration",
+        "Family fun"
+      ],
+      "supported_companions": [
+        "Family",
+        "Solo",
+        "Partner",
+        "Friends"
+      ],
+      "amenities": [
+        "Hilltop heritage",
+        "Peaceful courtyard",
+        "Coastal breeze"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-joggers-park-bandra",
+      "name": "Joggers' Park Seafront",
+      "slug": "joggers-park-bandra",
+      "description": "Beloved seaside park near Carter Road featuring shaded walking loops, open lawns, and breezy ocean benches.",
+      "area": "Bandra",
+      "locality": "Pali–Carter Road, Bandra West",
+      "category": "Play zones and entertainment",
+      "address": "Chimbai Road, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8225,
+          19.0623
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Family fun"
+      ],
+      "supported_companions": [
+        "Family",
+        "Solo",
+        "Friends",
+        "Partner"
+      ],
+      "amenities": [
+        "Walking track",
+        "Seafront lawn",
+        "Shaded benches"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-bkc-plaza",
+      "name": "BKC Cultural & Dining Promenade",
+      "slug": "bkc-cultural-dining-promenade",
+      "description": "Modern wide-boulevard district in Bandra East anchored by cultural venues, open plazas, and contemporary restaurants.",
+      "area": "Bandra",
+      "locality": "Bandra Kurla Complex",
+      "category": "Cafes and restaurants",
+      "address": "G Block, Bandra Kurla Complex, Bandra East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8657,
+          19.0653
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900"
+      ],
+      "supported_moods": [
+        "Luxury",
+        "Food lover",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Colleagues",
+        "Friends",
+        "Partner",
+        "Family"
+      ],
+      "amenities": [
+        "Modern dining plaza",
+        "Cultural spaces",
+        "Pedestrian walkways"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-bandra-reclamation",
+      "name": "Bandra Reclamation Sea Link Promenade",
+      "slug": "bandra-reclamation-promenade",
+      "description": "Quiet bayside walkway framing close-up sunset angles of the Bandra–Worli Sea Link cables over Mahim Bay.",
+      "area": "Bandra",
+      "locality": "Bandra Reclamation",
+      "category": "Places and tourist attractions",
+      "address": "KC Marg, Bandra Reclamation, Bandra West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8295,
+          19.0445
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900"
+      ],
+      "supported_moods": [
+        "Romantic",
+        "Relaxation",
+        "Spontaneous",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Solo",
+        "Friends"
+      ],
+      "amenities": [
+        "Sea Link viewpoint",
+        "Bay promenade",
+        "Photography spot"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-suruchi-beach",
+      "name": "Suruchi Beach & Palm Trail",
+      "slug": "suruchi-beach-vasai",
+      "description": "Serene tree-lined beach near Vasai Fort with long uninterrupted sand stretches for golden-hour walks.",
+      "area": "Vasai–Virar",
+      "locality": "Vasai West",
+      "category": "Places and tourist attractions",
+      "address": "Suruchi Beach Road, Vasai West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7852,
+          19.3547
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Romantic",
+        "Nature lover"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Family",
+        "Solo",
+        "Friends"
+      ],
+      "amenities": [
+        "Quiet shoreline",
+        "Palm grove",
+        "Sunset views"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-tungareshwar-trail",
+      "name": "Tungareshwar Forest & Plateau Trail",
+      "slug": "tungareshwar-forest-trail",
+      "description": "Lush forested hill path in Vasai East popular for morning nature walks, monsoon streams, and birdwatching.",
+      "area": "Vasai–Virar",
+      "locality": "Vasai East",
+      "category": "Play zones and entertainment",
+      "address": "Tungareshwar Temple Road, Vasai East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8855,
+          19.4227
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1448375240586-882707db888b?w=900"
+      ],
+      "supported_moods": [
+        "Adventure",
+        "Nature lover",
+        "Exploration"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Forest trail",
+        "Hilltop views",
+        "Fresh morning air"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": false,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-jivdani-hill",
+      "name": "Jivdani Hill & Steps Overlook",
+      "slug": "jivdani-hill-virar",
+      "description": "Prominent hilltop landmark rising above Virar East with sweeping views over the Vasai–Virar plain.",
+      "area": "Vasai–Virar",
+      "locality": "Virar East",
+      "category": "Places and tourist attractions",
+      "address": "Jivdani Hill Road, Virar East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8229,
+          19.4552
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
+      ],
+      "supported_moods": [
+        "Exploration",
+        "Family fun",
+        "Adventure"
+      ],
+      "supported_companions": [
+        "Family",
+        "Friends",
+        "Solo"
+      ],
+      "amenities": [
+        "Hilltop viewpoint",
+        "Stone steps",
+        "City panorama"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-bhuigaon-beach",
+      "name": "Bhuigaon Coastal Village Shore",
+      "slug": "bhuigaon-beach",
+      "description": "Peaceful village coastline lined with orchards and coconut palms — ideal for unhurried weekend coastal stays.",
+      "area": "Vasai–Virar",
+      "locality": "Bhuigaon, Vasai West",
+      "category": "Resorts and staycations",
+      "address": "Bhuigaon Beach Road, Vasai West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7667,
+          19.3865
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Romantic"
+      ],
+      "supported_companions": [
+        "Family",
+        "Partner",
+        "Friends"
+      ],
+      "amenities": [
+        "Palm-fringed shore",
+        "Village lanes",
+        "Calm sunset"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-ambadi-vasai-food",
+      "name": "Ambadi Road & Manickpur Food Strip",
+      "slug": "ambadi-road-vasai-food",
+      "description": "Lively neighbourhood avenue in Vasai West known for evening street food, local bakeries, and casual eateries.",
+      "area": "Vasai–Virar",
+      "locality": "Vasai West",
+      "category": "Famous food places",
+      "address": "Ambadi Road, Vasai West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8297,
+          19.3832
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Spontaneous",
+        "Family fun"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Family",
+        "Solo"
+      ],
+      "amenities": [
+        "Local snacks",
+        "Bakeries",
+        "Evening buzz"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-satpati-harbour",
+      "name": "Satpati Coastal Village & Harbourfront",
+      "slug": "satpati-harbourfront",
+      "description": "Traditional Konkan fishing harbour renowned for wooden trawlers, coastal breeze, and authentic local coastal fare.",
+      "area": "Palghar",
+      "locality": "Satpati, Palghar West",
+      "category": "Famous food places",
+      "address": "Satpati Jetty Road, Palghar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7072,
+          19.7192
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Exploration",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo",
+        "Family"
+      ],
+      "amenities": [
+        "Fishing harbour",
+        "Coastal food culture",
+        "Photography"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-mahim-beach-palghar",
+      "name": "Mahim Beach & Palm Belt",
+      "slug": "mahim-beach-palghar",
+      "description": "Quiet coastal belt between Kelva and Shirgaon surrounded by coconut palms and homestay-style weekend retreats.",
+      "area": "Palghar",
+      "locality": "Mahim, Palghar",
+      "category": "Resorts and staycations",
+      "address": "Mahim Beach Road, Palghar",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7248,
+          19.6584
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Nature lover",
+        "Romantic"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Family",
+        "Friends"
+      ],
+      "amenities": [
+        "Palm grove",
+        "Quiet shore",
+        "Slow weekend escape"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-vandri-lake",
+      "name": "Vandri Lake Scenic Shore",
+      "slug": "vandri-lake-palghar",
+      "description": "Calm freshwater reservoir surrounded by rolling green hills near Palghar, ideal for serene lakeside pauses.",
+      "area": "Palghar",
+      "locality": "Vandri, Palghar",
+      "category": "Places and tourist attractions",
+      "address": "Vandri Lake Road, Palghar",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8594,
+          19.6197
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900"
+      ],
+      "supported_moods": [
+        "Nature lover",
+        "Relaxation",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Family",
+        "Solo"
+      ],
+      "amenities": [
+        "Lakeside view",
+        "Green hills",
+        "Quiet picnic spot"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Afternoon"
+      ],
+      "is_hidden_gem": true,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-kacheri-road-palghar",
+      "name": "Kacheri Road & Station Café Lane",
+      "slug": "kacheri-road-palghar",
+      "description": "Central Palghar high street connecting local cafés, bakeries, and everyday town favourites.",
+      "area": "Palghar",
+      "locality": "Palghar Town",
+      "category": "Cafes and restaurants",
+      "address": "Kacheri Road, Palghar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7655,
+          19.6969
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Relaxation",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Solo",
+        "Family",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Town high street",
+        "Local bakeries",
+        "Easy transit access"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-gorai-uttan-shore",
+      "name": "Velankanni & Gorai–Uttan Coastal Belt",
+      "slug": "velankanni-uttan-coastal-belt",
+      "description": "Quiet coastal road winding through hillocks and seaside villages between Uttan and Gorai.",
+      "area": "Mira–Bhayandar",
+      "locality": "Uttan–Gorai Border",
+      "category": "Resorts and staycations",
+      "address": "Uttan–Gorai Coastal Road, Bhayandar West",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.7834,
+          19.2591
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=900"
+      ],
+      "supported_moods": [
+        "Relaxation",
+        "Romantic",
+        "Nature lover",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Partner",
+        "Family",
+        "Friends"
+      ],
+      "amenities": [
+        "Coastal drive",
+        "Quiet coves",
+        "Weekend calm"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-kanakia-mira-cafes",
+      "name": "Kanakia & Beverly Park Café Avenue",
+      "slug": "kanakia-beverly-park-avenue",
+      "description": "Walkable residential high street in Mira Road East popular for neighbourhood coffee shops and casual catch-ups.",
+      "area": "Mira–Bhayandar",
+      "locality": "Kanakia, Mira Road East",
+      "category": "Cafes and restaurants",
+      "address": "Beverly Park Road, Mira Road East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8682,
+          19.2874
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Relaxation",
+        "Creative"
+      ],
+      "supported_companions": [
+        "Friends",
+        "Partner",
+        "Solo",
+        "Colleagues"
+      ],
+      "amenities": [
+        "Neighbourhood cafés",
+        "Evening hangouts",
+        "Easy parking"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Afternoon",
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-shivar-garden-food",
+      "name": "Shivar Garden & Mira Road Food Lane",
+      "slug": "shivar-garden-food-lane",
+      "description": "Popular evening dining corridor in Mira Road featuring family restaurants, dessert stops, and local street food.",
+      "area": "Mira–Bhayandar",
+      "locality": "Shivar Garden, Mira Road East",
+      "category": "Famous food places",
+      "address": "Shivar Garden, Mira–Bhayandar Road",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8639,
+          19.2819
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900"
+      ],
+      "supported_moods": [
+        "Food lover",
+        "Family fun",
+        "Spontaneous"
+      ],
+      "supported_companions": [
+        "Family",
+        "Friends",
+        "Partner"
+      ],
+      "amenities": [
+        "Dining strip",
+        "Evening street food",
+        "Family seating"
+      ],
+      "indoor_outdoor": "Both",
+      "best_time_of_day": [
+        "Evening",
+        "Night"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    },
+    {
+      "id": "seed-mb-central-park",
+      "name": "Mira–Bhayandar Central Park & Greens",
+      "slug": "mira-bhayandar-central-park",
+      "description": "Open civic parkland with paved walking loops, landscaped lawns, and family-friendly outdoor play spaces.",
+      "area": "Mira–Bhayandar",
+      "locality": "Bhayandar East",
+      "category": "Play zones and entertainment",
+      "address": "Golden Nest – Bhayandar East",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          72.8589,
+          19.2912
+        ]
+      },
+      "image_urls": [
+        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900"
+      ],
+      "supported_moods": [
+        "Family fun",
+        "Relaxation",
+        "Nature lover"
+      ],
+      "supported_companions": [
+        "Family",
+        "Solo",
+        "Friends"
+      ],
+      "amenities": [
+        "Public park",
+        "Walking paths",
+        "Open play lawns"
+      ],
+      "indoor_outdoor": "Outdoor",
+      "best_time_of_day": [
+        "Morning",
+        "Evening"
+      ],
+      "is_hidden_gem": false,
+      "family_friendly": true,
+      "data_source": "Public civic & landmark directory",
+      "last_verified_at": "2026-01-15T00:00:00+00:00",
+      "publication_status": "published",
+      "created_at": "2026-12-09T07:02:04.919875+00:00",
+      "updated_at": "2026-12-09T07:02:04.919875+00:00"
+    }
+  ],
+  "plans": [
+    {
+      "title": "Bandra · Evening plan",
+      "area": "Bandra",
+      "moods": [
+        "Food lover"
+      ],
+      "companion": "Friends",
+      "budget": "₹500–₹1,000",
+      "time_of_day": "Evening",
+      "stops": [
+        {
+          "slot": "Afternoon",
+          "suggested_time": "04:00 PM",
+          "place_id": "seed-pali-hill-bandra",
+          "name": "Pali Hill & Hill Road Social Quarter",
+          "area": "Bandra",
+          "category": "Nightlife"
+        },
+        {
+          "slot": "Evening",
+          "suggested_time": "06:00 PM",
+          "place_id": "seed-carter-road",
+          "name": "Carter Road Promenade",
+          "area": "Bandra",
+          "category": "Famous food places"
+        },
+        {
+          "slot": "Night",
+          "suggested_time": "08:00 PM",
+          "place_id": "seed-chapel-road",
+          "name": "Chapel Road & Ranwar Village Art Lanes",
+          "area": "Bandra",
+          "category": "Cafes and restaurants"
+        }
+      ],
+      "notes": null,
+      "id": "plan-1b96cc2852",
+      "client_id": "vybe-xd2j6j16mxfrn397",
+      "created_at": "2026-12-09T06:52:26.358149+00:00"
+    }
+  ],
+  "wishlist": []
+}
